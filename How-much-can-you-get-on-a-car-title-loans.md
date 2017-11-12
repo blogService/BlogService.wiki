@@ -13,7 +13,7 @@ What do you need to get a car title loan?
 
 Applicants for a title loan must be at least 18 years of age to apply for or receive a title loan. You will need a social security number and while a job is the most desirable option, you should also have a regular source of income. You will have to bring proof of that income. This is necessary to ensure that you are able to pay the money you are borrowing. A driver's license or state identification is also required when completing an application. Be sure to bring the names, addresses and phone numbers of two personal references.
 
-Obviously you will need a vehicle to get a <a href="https://www.embassyloans.com/html/">auto title loans.</a> You must be the owner of the vehicle and in the states where a car title is used as collateral, you must also be free and clear and in your name. You must be the sole owner of the vehicle, with only your name listed on the title.
+Obviously you will need a vehicle to get a <a href="https://www.embassyloans.com/">auto title loans.</a> You must be the owner of the vehicle and in the states where a car title is used as collateral, you must also be free and clear and in your name. You must be the sole owner of the vehicle, with only your name listed on the title.
 
 Most auto title loan lenders make loans on all makes and models of vehicles, but you should check with several lenders to make sure that your vehicle is eligible if you have a vehicle that is older than 15 years old. . The loan amount that is eligible for depends on the value of the vehicle, as well as state regulations.
 
