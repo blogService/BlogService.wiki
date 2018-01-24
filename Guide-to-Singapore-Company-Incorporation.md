@@ -5,7 +5,9 @@ New startups enjoy the above tax benefits for the first three tax years. With ca
 **Please check the basic requirements below:**
 
 • Minimum 1 Shareholder + 1 Resident Director + 1 Company Secretary 
+
 • Minimum initial paid-up share capital is S$1 
+
 • Singapore Company must have a Singapore registered office address
 
 For business entrepreneurs who are in doubt of what type of business structure to use, we have prepared a brief description for each business structure:
